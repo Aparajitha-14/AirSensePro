@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tail:*)",
+      "Bash(timeout 10 python:*)",
+      "Bash(python:*)",
+      "Bash(curl:*)",
+      "Bash(echo === Devices ===:*)",
+      "Bash(grep:*)",
+      "Bash(pkill:*)",
+      "Bash(npx vite:*)",
+      "Bash(npm install:*)",
+      "Bash(ls:*)",
+      "Bash(chmod +x:*)"
+    ]
+  }
+}

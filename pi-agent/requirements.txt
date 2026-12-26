@@ -1,0 +1,15 @@
+# AirSensePro Pi Agent dependencies
+# On Raspberry Pi, install into a venv:
+#   python3 -m venv venv && source venv/bin/activate
+#   pip install -r requirements.txt
+
+requests>=2.31.0
+python-dotenv>=1.0.1
+
+# CircuitPython / Blinka (Raspberry Pi hardware access)
+# These are only needed on the Pi — MOCK_MODE=true skips them.
+adafruit-blinka>=8.20.0
+adafruit-circuitpython-bme280>=2.6.0
+adafruit-circuitpython-ens160>=1.0.0
+adafruit-circuitpython-sgp40>=1.3.0
+adafruit-circuitpython-ads1x15>=2.2.0

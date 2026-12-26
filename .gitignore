@@ -1,0 +1,19 @@
+# Backend
+backend/data/*.db
+backend/data/reports/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.env
+backend/.venv/
+serial_bridge/serial_bridge.json
+*.pyc
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# OS
+.DS_Store
+pi-agent/*.log
+pi-agent/buffer.db

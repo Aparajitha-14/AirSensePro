@@ -1,0 +1,25 @@
+{
+  "trained_at": "2026-08-26T17:30:57.458835+00:00",
+  "n_samples": 19308,
+  "n_train": 15446,
+  "n_test": 3862,
+  "results": {
+    "LinearRegression": {
+      "MAE": 14.026,
+      "RMSE": 16.368,
+      "R2": -0.006
+    },
+    "RandomForest": {
+      "MAE": 5.008,
+      "RMSE": 6.326,
+      "R2": 0.85
+    },
+    "GradientBoosting": {
+      "MAE": 9.055,
+      "RMSE": 11.238,
+      "R2": 0.526
+    }
+  },
+  "selected_model": "RandomForest",
+  "model_version": "v20260826-173057-RandomForest"
+}
